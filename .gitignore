@@ -1,3 +1,18 @@
 result.xml
 __pycache__
 .pytest_cache
+
+# Test reports
+result*.xml
+
+# Python virtualenv
+.venv/
+venv/
+
+# Local tooling binaries (WireMock...)
+*.jar
+
+# OS / IDEs
+.DS_Store
+.idea/
+.vscode/
